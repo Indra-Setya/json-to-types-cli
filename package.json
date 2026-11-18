@@ -1,0 +1,28 @@
+{
+  "name": "json-to-types-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency JSON to TypeScript interfaces, Zod schemas, and PostgreSQL CREATE TABLE DDL generator",
+  "type": "module",
+  "main": "./src/index.js",
+  "bin": {
+    "json-to-types": "./bin/json-to-types.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "json",
+    "typescript",
+    "zod",
+    "postgresql",
+    "codegen",
+    "schema",
+    "cli",
+    "nodejs"
+  ],
+  "author": "Indra Setya Ari Irawan <irwanblora286@gmail.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
